@@ -1,7 +1,6 @@
 package Array;
 
-import java.sql.SQLOutput;
-import java.util.HashMap;
+
 
 public class array2 {
 
@@ -24,7 +23,7 @@ public class array2 {
       int arr[]={1,2,3,3};
 
 int result=SecondSmallest(arr);
-        System.out.println(result);
+      //  System.out.println(result);
 
     }
 

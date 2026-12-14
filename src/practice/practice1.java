@@ -52,8 +52,13 @@ public class practice1 {
 //}
 
 
-        int sum=1+2;
-        System.out.println(sum);
+//        int sum=1+2;
+//        System.out.println(sum);
+
+        String str="";
+        str=str+" rai";
+
+        System.out.println(5/2);
     }
 }
 

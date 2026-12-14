@@ -22,7 +22,7 @@ public class Print_all_subsequence_where_sum_is_k {
     public static void main(String[] args) {
         int [] nums={1,2,1,2,1,1};
         int n= nums.length;
-        int k=2;
+        int k=7;
         List<Integer> list=new ArrayList<>();
         print(0,n,nums,0,k,list);
     }
